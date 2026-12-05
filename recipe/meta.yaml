@@ -1,5 +1,5 @@
 {% set name = "sdtfile" %}
-{% set version = "2026.11.6" %}
+{% set version = "2026.12.4" %}
 {% set python_min = "3.12" %}
 
 
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 0955e285fb619425f6efe5dd589bc93f011b662af9e84ea40fc308a6bb1d6db3
+  sha256: ddb6e8689470fa00798e4b5e3f78b5b51422a1da00f564f858e60f9c38389b35
 
 build:
   number: 0
